@@ -16,7 +16,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+ssh://git@github.com/eyecatchup/vue-cookieconsent.git"
+    "url": "git+https://github.com/eyecatchup/vue-cookieconsent.git"
   },
   "license": "MIT",
   "author": "Stephan Schmitz <eyecatchup@gmail.com>",
